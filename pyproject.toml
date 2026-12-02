@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-pickle-risk-audit"
+version = "1.0.0"
+description = "Read-only AST scanner for pickle-backed deserialization calls"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+pickle-risk-audit = "pickle_risk_audit.scanner:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

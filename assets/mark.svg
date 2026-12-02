@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 120" role="img" aria-labelledby="t d">
+<title id="t">Pickle Risk Audit</title><desc id="d">Abstract project mark with sound waves and a protected code path.</desc>
+<rect x="1" y="1" width="238" height="118" rx="18" fill="#111827" stroke="#334155" stroke-width="2"/>
+<path d="M32 62h16l12-22 18 44 14-30 12 8h20" fill="none" stroke="#F59E0B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M153 43a25 25 0 0 1 0 38M168 32a41 41 0 0 1 0 60" fill="none" stroke="#F8FAFC" stroke-width="5" stroke-linecap="round"/>
+<circle cx="207" cy="61" r="7" fill="#F59E0B"/>
+</svg>
